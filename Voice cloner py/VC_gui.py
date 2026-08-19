@@ -1,4 +1,6 @@
-"""Desktop GUI for the voice cloning backend."""
+"""Desktop GUI for the voice cloning backend. COOL stuff eh
+you must use [python .venv\VC_gui.py] in the terminal cuz there is some kind of problem with the interpreter :D  
+"""
 
 from __future__ import annotations
 

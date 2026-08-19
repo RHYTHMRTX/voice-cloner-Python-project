@@ -1,7 +1,9 @@
-"""Voice cloning and text-to-speech backend.
+"""Voice cloning and text-to-speech backend. :D
 
 This module uses Coqui XTTS-v2. The model is loaded lazily because it is large
 and downloads its weights the first time it is used.
+
+you must use [python .venv\VC_gui.py] in the terminal cuz there is some kind of problem with the interpreter :D  
 """
 
 from __future__ import annotations
